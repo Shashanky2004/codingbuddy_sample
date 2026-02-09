@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Note Taker</title>
+  <link rel="stylesheet" href="styles.css" />
+  <!-- Module scripts for configuration and utilities -->
+  <script type="module" src="config.js" defer></script>
+  <script type="module" src="utils.js" defer></script>
+  <!-- Main application script -->
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>Note Taker</h1>
+  </header>
+
+  <section id="controls">
+    <input type="text" id="search-input" placeholder="Search notes..." />
+    <button type="button" id="clear-all-btn">Clear All Notes</button>
+  </section>
+
+  <form id="note-form">
+    <div class="form-group">
+      <label for="note-title">Title</label>
+      <input type="text" id="note-title" name="title" placeholder="Note title" required />
+    </div>
+    <div class="form-group">
+      <label for="note-content">Content</label>
+      <textarea id="note-content" name="content" placeholder="Note content" rows="5" required></textarea>
+    </div>
+    <button type="submit">Add Note</button>
+  </form>
+
+  <div id="note-list"></div>
+
+  <div id="feedback" aria-live="polite" role="status"></div>
+</body>
+</html>
